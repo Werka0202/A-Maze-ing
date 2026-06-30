@@ -1,0 +1,6 @@
+__pycache__/
+.mypy_cache/
+venv
+en.subject.pdf
+output_validator.py
+output_maze.txt
